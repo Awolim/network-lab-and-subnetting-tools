@@ -24,4 +24,23 @@ The included Python script accepts an IPv4 address and CIDR prefix (e.g., `192.1
 
 ### **Usage:**
 ```bash
+
+## 🔒 Network Security & Protocol Highlights
+
+### **1. OSI Model vs. TCP/IP Stack**
+- **Application Layer:** HTTP/HTTPS, DNS, SSH, FTP
+- **Transport Layer:** TCP (Connection-oriented, reliable), UDP (Connectionless, fast)
+- **Network Layer:** IP Address routing, ICMP
+- **Data Link Layer:** MAC Addressing, Switches, VLANs
+
+### **2. Wireless Security (WPA2 / WPA3)**
+- **WPA2-Personal:** Uses **AES-CCMP** encryption with pre-shared keys (PSK).
+- **Subnetting Best Practice:** Isolating guest Wi-Fi networks onto separate VLANs to prevent unauthorized internal network access.
+
+---
+
+## ✍️ Author
+**Milowa Uyazi Yako**  
+Second-Year IT Student | Tech-Driven Virtual Assistant  
+📧 UyaziYako@gmail.com
 python subnet_calculator.py
